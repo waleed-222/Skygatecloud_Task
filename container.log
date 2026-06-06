@@ -1,0 +1,15 @@
+[2026-06-05 23:25:32] [INFO ] .\main.c:180: logging framework online
+[2026-06-05 23:25:32] [WARN ] .\main.c:181: example warning, code=7
+[2026-06-05 23:25:32] [ERROR] .\main.c:182: example error: demo
+[2026-06-05 23:30:57] [INFO ] .\main.c:180: logging framework online
+[2026-06-05 23:30:57] [WARN ] .\main.c:181: example warning, code=7
+[2026-06-05 23:30:57] [ERROR] .\main.c:182: example error: demo
+[2026-06-06 10:54:26] [INFO ] .\main.c:180: logging framework online
+[2026-06-06 10:54:26] [WARN ] .\main.c:181: example warning, code=7
+[2026-06-06 10:54:26] [ERROR] .\main.c:182: example error: demo
+[2026-06-06 11:18:50] [INFO ] .\main.c:180: logging framework online
+[2026-06-06 11:18:50] [WARN ] .\main.c:181: example warning, code=7
+[2026-06-06 11:18:50] [ERROR] .\main.c:182: example error: demo
+[2026-06-06 11:20:23] [INFO ] main.c:223: logging framework online
+[2026-06-06 11:20:23] [WARN ] main.c:224: example warning, code=7
+[2026-06-06 11:20:23] [ERROR] main.c:225: example error: demo
